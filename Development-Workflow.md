@@ -32,7 +32,7 @@ cd glamod-nuim
 ## Create a new feature branch
 * Once/If implemented, activate the development environment for the current session (the following command only needs to be executed once per session):
 ```
-source venv/bin/activate
+conda activate glamod_nuim
 ```
 * Checkout and update the `master` branch:
 ```
@@ -46,7 +46,7 @@ git checkout -b <feature_branch_name>
 ```
 * Share the feature branch to GitHub:
 ```
-git push --set-upstream origin <feature_branch_name>
+git push --set-upstream origin
 ```
 
 ## Modify the code
